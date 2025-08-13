@@ -1,0 +1,44 @@
+ body {
+     background: linear-gradient(135deg, #07ae8d, #09bd9f);
+     height: 100vh;
+ }
+
+ .card {
+     border-radius: 1rem;
+     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+ }
+
+ .form-control {
+     border-radius: 0.5rem;
+ }
+
+ .divider {
+     position: relative;
+     text-align: center;
+     margin: 2rem 0;
+ }
+
+ .divider::before,
+ .divider::after {
+     content: "";
+     position: absolute;
+     top: 50%;
+     width: 40%;
+     height: 1px;
+     background: #ccc;
+ }
+
+ .divider::before {
+     left: 0;
+ }
+
+ .divider::after {
+     right: 0;
+ }
+
+ .divider span {
+     padding: 0 1rem;
+     background: #fff;
+     font-weight: bold;
+     color: #666;
+ }
